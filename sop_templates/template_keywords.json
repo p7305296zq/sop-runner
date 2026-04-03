@@ -1,0 +1,58 @@
+[
+  {
+    "name": "SOP_NEW_FIRST_AID_KIT",
+    "template": "SOP_NEW_FIRST_AID_KIT.docx",
+    "keywords": [
+      "急救盒",
+      "first aid kit"
+    ],
+    "priority": 0
+  },
+  {
+    "name": "SOP_NEW_FIRST_AID_BAG",
+    "template": "SOP_NEW_FIRST_AID_BAG.docx",
+    "keywords": [
+      "急救包",
+      "first aid bag"
+    ],
+    "priority": 0
+  },
+  {
+    "name": "SOP_NEW_BANDAGE",
+    "template": "SOP_NEW_BANDAGE.docx",
+    "keywords": [
+      "创口贴","创可贴", 
+      "bandage","plaster"
+    ],
+    "priority": 100
+  },
+  {
+    "name": "SOP_NEW_SALINE_PAD",
+    "template": "SOP_NEW_SALINE_PAD.docx",
+    "keywords": [
+      "盐水擦片",
+      "生理盐水",
+      "saline pad",
+      "saline wipe"
+    ],
+    "priority": 0
+  },
+  {
+    "name": "SOP_NEW_OTHER",
+    "template": "SOP_NEW_OTHER.docx",
+    "keywords": [],
+    "priority": 0,
+    "is_default": true
+  },
+  {
+    "name": "SOP_New Alcohol Wipe",
+    "template": "SOP_New Alcohol Wipe.docx",
+    "keywords": [
+      "酒精棉片",
+      "酒精擦片",
+      "alcohol pad",
+      "alcohol wipe"
+    ],
+    "priority": 0
+  }
+]
